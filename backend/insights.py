@@ -123,12 +123,13 @@ class BusinessInsightsEngine:
                 avg_high_roi = high_roi_campaigns['ROI'].mean()
                 top_channels = high_roi_campaigns['Channel'].value_counts().head(3).to_dict()
                 
+                channel_list = ', '.join([f"{k} ({v} campaigns)" for k, v in list(top_channels.items())[:3]])
                 insights.append({
                     'type': 'success',
                     'category': 'Budget Allocation',
                     'title': 'Opportunity to scale high-performing campaigns',
                     'description': f'{len(high_roi_campaigns)} campaigns are generating ROI above {high_roi_threshold:.2f}.',
-                    'recommendation': f'Consider increasing budget for top channels: {', '.join([f"{k} ({v} campaigns)" for k, v in list(top_channels.items())[:3]])}',
+                    'recommendation': f'Consider increasing budget for top channels: {channel_list}',
                     'priority': 'high'
                 })
         
