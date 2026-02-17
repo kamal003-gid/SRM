@@ -1,0 +1,172 @@
+{
+  "design_system": {
+    "identity": {
+      "name": "Marketing Campaign Analytics Platform",
+      "archetype": "Swiss & High-Contrast (Modified for Dashboard)",
+      "emotion": "Clarity, Precision, Insight, Growth",
+      "metaphor": "The Mission Control"
+    },
+    "typography": {
+      "font_family": {
+        "headings": "Manrope, sans-serif",
+        "body": "Public Sans, sans-serif",
+        "mono": "JetBrains Mono, monospace"
+      },
+      "scale": {
+        "h1": "text-4xl font-bold tracking-tight lg:text-5xl",
+        "h2": "text-3xl font-semibold tracking-tight",
+        "h3": "text-2xl font-semibold tracking-tight",
+        "h4": "text-xl font-semibold tracking-tight",
+        "p": "text-base leading-7",
+        "small": "text-sm font-medium leading-none",
+        "tiny": "text-xs font-medium uppercase tracking-wider"
+      },
+      "usage_rules": [
+        "Use Manrope for all headings (h1-h4).",
+        "Use Public Sans for all body text, labels, and inputs.",
+        "Use JetBrains Mono for data values, code snippets, and IDs.",
+        "Headings must have tight tracking (-0.02em).",
+        "Labels must be uppercase and small (text-xs) with wide tracking (0.05em)."
+      ]
+    },
+    "colors": {
+      "palette": {
+        "primary": {
+          "DEFAULT": "#4F46E5",
+          "foreground": "#FFFFFF",
+          "hover": "#4338CA"
+        },
+        "secondary": {
+          "DEFAULT": "#F1F5F9",
+          "foreground": "#0F172A"
+        },
+        "background": {
+          "DEFAULT": "#F8FAFC",
+          "paper": "#FFFFFF",
+          "sidebar": "#FFFFFF"
+        },
+        "foreground": {
+          "DEFAULT": "#0F172A",
+          "muted": "#64748B"
+        },
+        "border": "#E2E8F0",
+        "semantic": {
+          "success": "#10B981",
+          "warning": "#F59E0B",
+          "error": "#F43F5E",
+          "info": "#3B82F6"
+        },
+        "charts": {
+          "revenue": "#10B981",
+          "cost": "#F43F5E",
+          "clicks": "#3B82F6",
+          "impressions": "#8B5CF6",
+          "conversions": "#F59E0B"
+        }
+      },
+      "rules": [
+        "Never use pure black (#000000). Use Slate-900 (#0F172A).",
+        "Backgrounds should be Slate-50 (#F8FAFC) to reduce eye strain.",
+        "Cards must be White (#FFFFFF) with a subtle border.",
+        "Use semantic colors ONLY for status and data visualization.",
+        "Primary color (Indigo) is for main actions and active states only."
+      ]
+    },
+    "layout": {
+      "grid_system": {
+        "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-4 p-4 md:p-6",
+        "card_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+      },
+      "spacing": {
+        "container_padding": "p-6 md:p-8",
+        "section_gap": "gap-8",
+        "widget_gap": "gap-4"
+      },
+      "containers": {
+        "card": "bg-white border border-slate-200 rounded-lg shadow-sm",
+        "sidebar": "w-64 border-r border-slate-200 bg-white h-screen fixed left-0 top-0",
+        "main_content": "ml-64 min-h-screen bg-slate-50"
+      }
+    },
+    "components": {
+      "buttons": {
+        "primary": "bg-indigo-600 text-white hover:bg-indigo-700 shadow-sm rounded-md px-4 py-2 font-medium transition-all",
+        "secondary": "bg-white text-slate-900 border border-slate-200 hover:bg-slate-50 shadow-sm rounded-md px-4 py-2 font-medium transition-all",
+        "ghost": "bg-transparent text-slate-600 hover:bg-slate-100 hover:text-slate-900 rounded-md px-4 py-2 transition-all"
+      },
+      "inputs": {
+        "default": "flex h-10 w-full rounded-md border border-slate-200 bg-white px-3 py-2 text-sm ring-offset-white file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-slate-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+      },
+      "cards": {
+        "metric": "p-6 bg-white rounded-lg border border-slate-200 shadow-sm hover:shadow-md transition-shadow",
+        "chart": "p-6 bg-white rounded-lg border border-slate-200 shadow-sm"
+      },
+      "tables": {
+        "wrapper": "w-full overflow-auto rounded-lg border border-slate-200",
+        "header": "bg-slate-50 text-slate-500 text-xs uppercase font-semibold tracking-wider",
+        "row": "border-b border-slate-100 hover:bg-slate-50/50 transition-colors"
+      }
+    },
+    "visual_enhancers": {
+      "shadows": {
+        "card": "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)",
+        "dropdown": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.05)"
+      },
+      "borders": {
+        "default": "1px solid #E2E8F0",
+        "active": "1px solid #4F46E5"
+      },
+      "radius": {
+        "default": "0.5rem",
+        "small": "0.375rem",
+        "large": "0.75rem"
+      }
+    },
+    "motion": {
+      "transitions": "transition-all duration-200 ease-in-out",
+      "hover_lift": "hover:-translate-y-0.5 hover:shadow-md",
+      "fade_in": "animate-in fade-in duration-500"
+    },
+    "assets": {
+      "images": {
+        "login_bg": "https://images.unsplash.com/photo-1770012977129-19f856a1f935?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwzfHx0ZWNoJTIwY29tcGFueSUyMGxvZ28lMjBtaW5pbWFsfGVufDB8fHx8MTc3MTMwOTA2Mnww&ixlib=rb-4.1.0&q=85",
+        "placeholder_logo_1": "https://images.unsplash.com/photo-1652156752342-c786f1e1d1ce?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwY29tcGFueSUyMGxvZ28lMjBtaW5pbWFsfGVufDB8fHx8MTc3MTMwOTA2Mnww&ixlib=rb-4.1.0&q=85",
+        "placeholder_logo_2": "https://images.unsplash.com/photo-1515968004492-e6224002d7db?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzV8MHwxfHNlYXJjaHwyfHx0ZWNoJTIwY29tcGFueSUyMGxvZ28lMjBtaW5pbWFsfGVufDB8fHx8MTc3MTMwOTA2Mnww&ixlib=rb-4.1.0&q=85",
+        "team_meeting": "https://images.unsplash.com/photo-1758873269035-aae0e1fd3422?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjBvZmZpY2UlMjBtYXJrZXRpbmclMjB0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3NzEzMDkwNjd8MA&ixlib=rb-4.1.0&q=85"
+      },
+      "icons": "Use lucide-react for all icons."
+    },
+    "instructions_to_main_agent": [
+      "Implement the sidebar layout with a fixed width of 64 (16rem).",
+      "Use Recharts for all data visualizations. Customize the colors to match the 'charts' palette.",
+      "Ensure all interactive elements have data-testid attributes.",
+      "Use the 'card' component for all dashboard widgets.",
+      "For the EDA page, use a grid layout to show multiple charts simultaneously.",
+      "For the Model Training page, use a stepper or tabbed interface to guide the user.",
+      "Ensure the application is responsive. On mobile, the sidebar should become a drawer.",
+      "Use 'sonner' for all toast notifications.",
+      "Do not use gradients for backgrounds. Keep it clean and flat.",
+      "Use 'Manrope' font for headings. You may need to import it from Google Fonts in index.css."
+    ],
+    "universal_guidelines": [
+      "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+      "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+      "Create depth through layered design elements with z-index hierarchy",
+      "Use glass-morphism effects with backdrop filters (12-24px blur) sparingly, mainly for sticky headers or overlays.",
+      "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+      "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+      "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+      "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+      "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+      "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+      "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+      "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+      "Prioritize using pre-existing components from src/components/ui when applicable",
+      "Create new components that match the style and conventions of existing components when needed",
+      "Examine existing components to understand the project's component patterns before creating new ones",
+      "Components MUST use named exports (export const ComponentName = ...)",
+      "Pages MUST use default exports (export default function PageName() {...})",
+      "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+    ]
+  }
+}
